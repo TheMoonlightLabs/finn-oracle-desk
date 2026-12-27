@@ -65,7 +65,7 @@ document.getElementById("verifyBtn").addEventListener("click", async () => {
   try {
     const body = JSON.parse(document.getElementById("receiptInput").value);
     const r = body.receipt || body;
-    const chSig = body.clearinghouse_signature_hex || r.clearinghouse_signature_hex;
+    const chSig = body.clearinghouse_sig_hex || r.clearinghouse_sig_hex || body.clearinghouse_signature_hex || r.clearinghouse_signature_hex;
     const preimage = [
       "compute-wager:v1:receipt", r.wager_id, r.contract_kind, r.party_a, r.party_b,
       String(r.party_a_stake_micro_usd), String(r.party_b_stake_micro_usd), r.outcome,

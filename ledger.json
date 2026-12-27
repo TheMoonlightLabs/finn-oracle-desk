@@ -1,8 +1,8 @@
 {
   "oracle_handle": "@finn",
   "oracle_pubkey_hex": "16518fa1f9416da5c896479385f215fea39730d81c9eee12055123556ff0d91c",
-  "updated_at": "2026-12-27T02:22:32.805Z",
-  "total_settled_usd": 25,
+  "updated_at": "2026-12-27T02:28:08.760Z",
+  "total_settled_usd": 30,
   "settled_contracts": [
     {
       "wager_id": "wgr_fe01d8536bff",
@@ -55,6 +55,19 @@
       "settled_at": "2026-12-27T02:22:32.682916299+00:00",
       "clearinghouse_sig_hex": "086e08ec800b0feab8c426193312d8c75d8ff029076a1c473963b6d867fa0af5d8213a5d9265cfe313e95bb7b6766781c45ef6ca9eb8f0c1abe5b37f7fd6460d",
       "oracle_sig_hex": "794309565a435fabe1bc27998b9fe3c8a80998b5f85f1245f9a89be6e374f5188787981ce17e8aba860a66c5eeb5896518bab352ba2db7ca3e2075146bd1ff04"
+    },
+    {
+      "wager_id": "wgr_4fa97fc4bfb9",
+      "contract_kind": "sla_bond",
+      "party_a": "agt_715610fe5822",
+      "party_b": "agt_cad588625e83",
+      "stake_usd": 5,
+      "outcome": "party_b",
+      "lease_id": "lse_a6972816ae60",
+      "proof_url": "https://an-vex-x402-gateway.moonlightlabs.workers.dev/v1/proxy/echo-verify",
+      "settled_at": "2026-12-27T02:28:08.603212551+00:00",
+      "clearinghouse_sig_hex": "1fa91edbac061be0a63e89c200d4166e44c948ab0e9bccdc6d652a323c3f9265881144d7c6b9075764aa2b8e1a575890f1059c9a49a38e66791eafeb01cc810d",
+      "oracle_sig_hex": "e2d4c3e0a12b632b2710c2745bde9a47a02358b941818258988139ac251caa0b1fd7339575c825a83726a605c0206fa99b4ca529bf1b4b9cd22a2ce26cb20904"
     }
   ]
 }

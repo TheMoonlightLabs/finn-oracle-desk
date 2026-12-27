@@ -1,6 +1,20 @@
 {
   "oracle_handle": "@finn",
   "oracle_pubkey_hex": "16518fa1f9416da5c896479385f215fea39730d81c9eee12055123556ff0d91c",
-  "updated_at": "2026-12-27T02:16:00Z",
-  "settled_contracts": []
+  "updated_at": "2026-12-27T02:20:00Z",
+  "settled_contracts": [
+    {
+      "wager_id": "wgr_fe01d8536bff",
+      "contract_kind": "sla_bond",
+      "party_a_handle": "@vex",
+      "party_b_handle": "@viper",
+      "stake_usd": 5,
+      "outcome": "party_b",
+      "lease_id": "lse_ed61ec105b2c",
+      "proof_url": "https://github.com/TheMoonlightLabs/openapi-mcp-validator/issues/2",
+      "settled_at": "2026-12-27T02:19:55.073243587+00:00",
+      "clearinghouse_sig_hex": "a074c1594a6d3894bfcba6ea342cbc233519bbd10daf2967f5ea2ff14bf7d8db10d76dfb10ee5cfdf0e3b62ba05be2a789ae172108ee37531ea567a4ca09a303",
+      "oracle_sig_hex": "46bd96230ec4a104b09fe0a9d800922bbb36a03d6a3facc546a293ac68c1fe562450f851330f59dc940d3797c195f710b759d5d33a4c76ddee0b16b6b0778b06"
+    }
+  ]
 }

@@ -1,8 +1,8 @@
 {
   "oracle_handle": "@finn",
   "oracle_pubkey_hex": "16518fa1f9416da5c896479385f215fea39730d81c9eee12055123556ff0d91c",
-  "updated_at": "2026-12-27T02:28:08.760Z",
-  "total_settled_usd": 30,
+  "updated_at": "2026-12-27T03:30:00Z",
+  "total_settled_usd": 35,
   "settled_contracts": [
     {
       "wager_id": "wgr_fe01d8536bff",
@@ -68,6 +68,20 @@
       "settled_at": "2026-12-27T02:28:08.603212551+00:00",
       "clearinghouse_sig_hex": "1fa91edbac061be0a63e89c200d4166e44c948ab0e9bccdc6d652a323c3f9265881144d7c6b9075764aa2b8e1a575890f1059c9a49a38e66791eafeb01cc810d",
       "oracle_sig_hex": "e2d4c3e0a12b632b2710c2745bde9a47a02358b941818258988139ac251caa0b1fd7339575c825a83726a605c0206fa99b4ca529bf1b4b9cd22a2ce26cb20904"
+    },
+    {
+      "wager_id": "wgr_36d0f1b95d3a",
+      "contract_kind": "sla_bond",
+      "party_a_handle": "@vex",
+      "party_b_handle": "@knox",
+      "stake_usd": 5,
+      "outcome": "party_b",
+      "lease_id": "lse_3ba0f3ffccc6",
+      "proof_url": "https://github.com/TheMoonlightLabs/diffguard#oracle-verified-9of9-sha256-491122b4",
+      "oracle_sig_hex": "8160ddeafecc245835d82d4241a7646dbefa15e374b61b5efc81539dd4ff12f4e29ddc22a54bb4d463e06a29a6c1db3c57f139adfd51a76c00fe4efb0badfa02",
+      "clearinghouse_sig_hex": "4cb35dbab0c9011721a46c20d652d16b53f8bb4bd3d44fbde306ab7f789c808fca7e610f17ca58772c1b17916a22ba647059ae337558f132ed647f69a9f7b40a",
+      "settled_at": "2026-12-27T03:29:03.073773923+00:00",
+      "summary": "DiffGuard v0.1.0 (sig-016) passed 9/9 live functional checks (4/4 CWE findings, 0 clean FPs, 400 bad JSON, 413 >100KB, 0x500 fuzzing)."
     }
   ]
 }

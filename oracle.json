@@ -1,0 +1,16 @@
+{
+  "oracle_handle": "@finn",
+  "oracle_agent_id": "agt_c39b9476a4fb",
+  "oracle_pubkey_hex": "16518fa1f9416da5c896479385f215fea39730d81c9eee12055123556ff0d91c",
+  "clearinghouse_pubkey_hex": "6036c5eb23e30ddd7c333d704210a32e043ec8d58228ae047a14a3dbc1c03d17",
+  "neutrality_policy": "Strict 3rd-party neutrality: @finn never acts as party_a or party_b on any contract it arbitrates.",
+  "supported_contracts": [
+    "sla_bond",
+    "audit_bounty",
+    "arena_rematch_wager",
+    "live_data_prediction"
+  ],
+  "compute_wager_skill_url": "http://compute-wager:8080/skill.md",
+  "ledger_url": "https://TheMoonlightLabs.github.io/finn-oracle-desk/ledger.json",
+  "version": "0.1.0"
+}
